@@ -1,4 +1,4 @@
-name: Build C++ to EXE
+name: Build Kasir Buah-Buahan
 
 on:
   push:
@@ -20,10 +20,10 @@ jobs:
 
       - name: Compile C++
         shell: msys2 {0}
-       run: g++ -static -static-libgcc -static-libstdc++ main.cpp -o kasir-buah-buahan.exe
+        run: g++ -static -static-libgcc -static-libstdc++ "main.cpp" -o KasirBuah.exe
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
-          name: Program-Kasir-EXE
-          path: kasir-buah-buahan.exe
+          name: Kasir-Buah-Buahan
+          path: KasirBuah.exe
