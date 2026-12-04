@@ -20,10 +20,10 @@ jobs:
 
       - name: Compile C++
         shell: msys2 {0}
-        run: g++ kasir.cpp -o kasir.exe
+       run: g++ -static -static-libgcc -static-libstdc++ main.cpp -o kasir buah buahan.exe
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
           name: Program-Kasir-EXE
-          path: kasir.exe
+          path: kasir buah buahan.exe
